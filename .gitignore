@@ -1,0 +1,22 @@
+# ROS build artifacts
+devel/
+build/
+install/
+*.pyc
+__pycache__/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Python
+*.egg-info/
+dist/
+*.pyo
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
